@@ -5,5 +5,7 @@ This wiki will cover detailed information about the team, as well as how to best
 1. [[Home]]
 1. [[The Team]]
 1. **Standards**
-   - [[Coding Standards]]
+   - [Coding Standards][coding-standards]
 1. [[Devops]] 
+
+[coding-standards]: https://github.com/asos-jonpovey/documentation-demo/wiki/Standards-Coding
