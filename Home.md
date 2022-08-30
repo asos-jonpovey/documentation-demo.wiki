@@ -7,6 +7,11 @@ This wiki will cover detailed information about the team, as well as how to best
 1. **Standards**
    - [Coding Standards][coding-standards]
 1. [[Devops]] 
-1. [[Design]]
+1. [Some flowcharty design][design]
 
 [coding-standards]: https://github.com/asos-jonpovey/documentation-demo/wiki/Standards-Coding
+[design]: https://github.com/asos-jonpovey/documentation-demo/wiki/Design
+
+### A Cat
+
+![A cat](https://github.com/asos-jonpovey/documentation-demo/wiki/images/cat-giphy.gif)
