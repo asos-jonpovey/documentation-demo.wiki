@@ -1,13 +1,8 @@
-# Team Info
+# Welcome to the Polly wiki!
+This wiki will cover detailed information about the team, as well as how to best contribute your awesome work.
 
-The team is responsible for the the API
-
-# Getting support
-
-The team provides constant support Monday-Friday during working hours, if you need us please contact us using the link below in [Microsoft Teams](https://MSTeams.com). 
-
-
-| Syntax      | Description |
-| ----------- | ----------- |
-| email      | team@myteam.com       |
-| Runbooks   | [Run books](https://MSTeams.com)        |
+## Getting Started
+1. [[Home]]
+1. [[The Team]]
+1. **Standards**
+   - [[Coding Standards]]
