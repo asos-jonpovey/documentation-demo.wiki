@@ -6,3 +6,4 @@ This wiki will cover detailed information about the team, as well as how to best
 1. [[The Team]]
 1. **Standards**
    - [[Coding Standards]]
+1. [[Devops]] 
