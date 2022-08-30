@@ -1,4 +1,4 @@
-# Welcome to the Polly wiki!
+# Welcome to the wiki!
 This wiki will cover detailed information about the team, as well as how to best contribute your awesome work.
 
 ## Getting Started
