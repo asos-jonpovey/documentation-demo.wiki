@@ -1,7 +1,7 @@
 ## Getting Started
 1. [[Home]]
 1. [[The Team]]
-1. **Standards**
+1. Standards
    - [Coding Standards][coding-standards]
 1. [[Devops]] 
 1. [Some flowcharty design][design]
