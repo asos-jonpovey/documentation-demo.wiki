@@ -2,7 +2,7 @@
 1. [[Home]]
 1. [[The Team]]
 1. **Standards**
-   - [Coding Standards][standards-coding]
+   - [Coding Standards][standardscoding]
 1. [[Devops]] 
 
-[standards-coding][https://github.com/asos-jonpovey/documentation-demo/wiki/Coding-Standards]
+[standardscoding][https://github.com/asos-jonpovey/documentation-demo/wiki/Coding-Standards]
