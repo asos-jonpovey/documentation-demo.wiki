@@ -5,6 +5,7 @@
    - [Coding Standards][coding-standards]
 1. [[Devops]] 
 1. [Some flowcharty design][design]
+1. [[Page added from frontend]]
 
 [coding-standards]: https://github.com/asos-jonpovey/documentation-demo/wiki/Standards-Coding
 [design]: https://github.com/asos-jonpovey/documentation-demo/wiki/Design
